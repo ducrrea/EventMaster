@@ -1,0 +1,82 @@
+:root { /*root é para definir variáveis pra todo mundo*/
+    --bg: #f4f4f9;
+    --text: #333;
+    --card-bg: #fff;
+    --accent: #4e053e;
+}
+
+body.dark-mode {
+    --bg: #121212;
+    --text: #e0e0e0;
+    --card-bg: #1e1e1e;
+    --accent: #fc07aa;
+}
+
+body {
+    background-color: var(--bg); /*var é para usar a variável definida no root*/
+    color: var(--text);
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    display: flex; 
+    width: 900px;
+}
+
+.form-section,
+.list-section {
+    flex: 1; 
+}
+
+input {
+    display: block;
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    background: var(--accent);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.guest-card {
+    background: var(--card-bg);
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.error-hidden {
+    color: red;
+    display: none;
+}
+
+.error-visible {
+    color: red;
+    display: block;
+}
+
+.btn-remove {
+    background: #cf6679;
+    font-size: 12px;
+}
+
+.btn-float {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+}
